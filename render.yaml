@@ -1,11 +1,11 @@
 services:
   - type: web
-    name: netflix-checker-bot
+    name: netflix-bot
     runtime: python
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn netflix_bot:app
     envVars:
-      - key: 8779432428:AAFfTz2pGvjOCMBYFsDJXgLjxMaGrm5_6Ys
-        value: 7234567890:ABCdefGHIjklMNOpqrsTUVwxyz
-      - key: 8653269259
-        value: 123456789
+      - key: BOT_TOKEN
+        value: 8779432428:AAFfTz2pGvjOCMBYFsDJXgLJxM
+      - key: CHAT_ID
+        value: 8653269259
